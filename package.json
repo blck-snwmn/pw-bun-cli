@@ -16,6 +16,6 @@
   },
   "dependencies": {
     "playwright": "1.65.2",
-    "puppeteer": "25.19.0"
+    "puppeteer": "26.0.0"
   }
 }
